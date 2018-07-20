@@ -1,0 +1,1 @@
+Copyright @opensourse. Anyone can use it.
